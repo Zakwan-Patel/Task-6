@@ -1,0 +1,3 @@
+California Housing – Linear Regression Evaluation
+MAE: Run notebook to compute
+RMSE: Run notebook to compute
